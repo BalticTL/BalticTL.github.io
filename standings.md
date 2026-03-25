@@ -40,15 +40,23 @@
   display: block;
 }
 
+@media (min-width: 901px) {
+  .markdown-body {
+    margin-left: 264px;
+    max-width: none;
+    padding-right: 24px;
+  }
+}
+
 .btl-content {
-  margin-left: 264px;
   padding: 20px 24px;
   box-sizing: border-box;
 }
 
 .sheet-frame {
   width: 100%;
-  height: 80vh;
+  height: calc(100vh - 170px);
+  min-height: 760px;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
   background: #ffffff;
@@ -67,12 +75,17 @@
   }
 
   .btl-content {
-    margin-left: 0;
     padding: 16px;
   }
 
+  .markdown-body {
+    margin-left: 0;
+    max-width: none;
+  }
+
   .sheet-frame {
-    height: 70vh;
+    height: 78vh;
+    min-height: 560px;
   }
 }
 </style>
